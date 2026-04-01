@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D0D0D"
+    android:gravity="center"
+    android:padding="36dp">
+
+    <!-- Garis emas atas -->
+    <View
+        android:layout_width="48dp"
+        android:layout_height="3dp"
+        android:background="#C9A84C"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Judul besar -->
+    <TextView
+        android:id="@+id/tvHello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HELLO"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:letterSpacing="0.3"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WORLD"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:textColor="#C9A84C"
+        android:letterSpacing="0.3"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Card identitas -->
+    <LinearLayout
+        android:id="@+id/cardIdentitas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_dark"
+        android:padding="28dp"
+        android:layout_marginBottom="40dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="— MAHASISWA —"
+            android:textSize="10sp"
+            android:textColor="#C9A84C"
+            android:letterSpacing="0.3"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#2A2A2A"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NAMA"
+            android:textSize="10sp"
+            android:textColor="#C9A84C"
+            android:letterSpacing="0.2"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvNama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trio Suro Wibowo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NIM"
+            android:textSize="10sp"
+            android:textColor="#C9A84C"
+            android:letterSpacing="0.2"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvNim"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2405551168"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- Tombol -->
+    <Button
+        android:id="@+id/btnTampilkan"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="TAMPILKAN IDENTITAS"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#0D0D0D"
+        android:backgroundTint="#C9A84C"
+        android:letterSpacing="0.2" />
+
+    <!-- Garis emas bawah -->
+    <View
+        android:layout_width="48dp"
+        android:layout_height="3dp"
+        android:background="#C9A84C"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
