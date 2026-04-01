@@ -1,8 +1,9 @@
 # 📱 Tugas 1 Pemrograman Mobile
 ### HelloWorldApp — Aplikasi Android Sederhana
 
-![SSAplikasi1]()
-![SSAplikasi2]()
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 
 ---
 
@@ -86,7 +87,8 @@ HelloWorldAppTest/
 
 ## 📸 Screenshot
 
-> Screenshot aplikasi akan ditambahkan setelah pengujian pada emulator
+<img width="1280" height="2856" alt="Screenshot_20260401_205358" src="https://github.com/user-attachments/assets/983cbcfa-e67f-4bc5-ac37-da5e9aca93fb" />
+<img width="1280" height="2856" alt="Screenshot_20260401_205440" src="https://github.com/user-attachments/assets/9f1f0a49-55c3-488c-8096-5838ac04c20c" />
 
 ---
 
